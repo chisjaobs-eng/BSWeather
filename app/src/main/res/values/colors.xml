@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="backdrop_fallback">#FF12223A</color>
+    <color name="status_bar_default">#FF16305C</color>
+
+    <color name="text_primary">#F2FFFFFF</color>
+    <color name="text_secondary">#C6FFFFFF</color>
+    <color name="text_tertiary">#8CFFFFFF</color>
+
+    <color name="glass_fill">#1FFFFFFF</color>
+    <color name="glass_stroke">#2BFFFFFF</color>
+    <color name="field_fill">#16FFFFFF</color>
+    <color name="divider">#24FFFFFF</color>
+
+    <color name="accent">#FF7FC4FF</color>
+    <color name="accent_pill">#4D7FC4FF</color>
+    <color name="error_bg">#4DFF6B6B</color>
+    <color name="pop_text">#FF9FD9FF</color>
+</resources>

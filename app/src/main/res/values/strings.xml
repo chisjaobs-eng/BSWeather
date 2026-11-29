@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BSWeather</string>
+    <string name="search_hint">搜索城市 / 地区，如 杭州 西湖</string>
+    <string name="search">搜索</string>
+    <string name="locate">定位</string>
+    <string name="seven_days">未来七天</string>
+    <string name="footer">“Brightstar”的一切app均完全免费。如果你付费获得，你肯定被骗了</string>
+</resources>
